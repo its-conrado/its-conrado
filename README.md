@@ -101,7 +101,7 @@ Tenho interesse especial em oportunidades relacionadas a:
 
 <div align="center">
 
-[![LinkedIn](https://www.linkedin.com/in/felipe-bindandi-135567b2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-bindandi-135567b2)
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipecbindandi@gmail.com)
 
