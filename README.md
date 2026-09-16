@@ -9,7 +9,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de Engenharia da Computação e atualmente estou construindo minha carreira na área de Tecnologia.
+Sou estudante de Ciência da Computação e atualmente estou construindo minha carreira na área de Tecnologia.
 
 Tenho interesse em **programação, análise de dados e desenvolvimento de soluções**, buscando sempre transformar conhecimento em projetos práticos.
 
@@ -89,7 +89,7 @@ Tenho interesse especial em oportunidades relacionadas a:
 - Matplotlib
 - HTML & CSS
 - Power BI
-- Fundamentos de Engenharia da Computação
+- Fundamentos da Ciência da Computação
 <div align="center">
 
 ![Pacman](https://raw.githubusercontent.com/Gabriel-Silva-Tech/Gabriel-Silva-Tech/output/pacman-contribution-graph.svg)
