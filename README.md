@@ -1,4 +1,4 @@
-# Olá, eu sou Felipe Conrado Bindandi! 👋
+# Olá, eu sou Felipe Conrado Bindandi! 
 
 🎓 Estudante de **Ciência da Computação**  
 💻 Em desenvolvimento na área de **Tecnologia**  
