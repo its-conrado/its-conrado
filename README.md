@@ -1,3 +1,7 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=200&section=header&text=Felipe%20Bindandi&fontSize=60&fontColor=4169E1&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descColor=ffffff)
+</div>
+
+
 # Olá, eu sou Felipe Conrado Bindandi! 
 
 🎓 Estudante de **Ciência da Computação**  
