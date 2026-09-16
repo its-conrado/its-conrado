@@ -41,7 +41,7 @@ Também valorizo o aprendizado contínuo e estou constantemente estudando novas 
 
 ## 📚 Formação
 
-🎓 **Engenharia da Computação**  
+🎓 **Ciência da Computação**  
 Cruzeiro do Sul — 2026 até 2030
 
 🎓 **Ensino Médio**  
