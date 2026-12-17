@@ -1,7 +1,7 @@
 
 <div align="center">
   <img
-    src="assets/banner-hogwarts.png"
+    src="portifólio mágico de Felipe Bindandi.png"
     width="100%"
     alt="Felipe Bindandi - The Wizarding Developer"
   />
