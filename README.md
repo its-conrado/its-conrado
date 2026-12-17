@@ -1,12 +1,16 @@
+
 <div align="center">
-  <a href="https://github.com/mandyborges"><img src="./assets/buttons/idioma-pt-ativo.svg" width="130" alt="PT · Português" /></a>
-  <a href="./translations/README.en.md"><img src="./assets/buttons/idioma-en.svg" width="130" alt="EN · English" /></a>
-  <a href="./translations/README.es.md"><img src="./assets/buttons/idioma-es.svg" width="130" alt="ES · Español" /></a>
-  <br/><br/>
-  <img src="/img/Portfólio Mágico de Felipe Bindandi.png" />
-  <br/><br/>
-  <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-FF4695?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-  <a href="./docs/CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>
+  <img
+    src="assets/banner-hogwarts.png"
+    width="100%"
+    alt="Felipe Bindandi - The Wizarding Developer"
+  />
+</div>
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=felipe%40hogwarts%3A~%24+Building+solutions%2C+one+algorithm+at+a+time..." />
+
 </div>
 
 
