@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=6366F1&height=200&section=header&text=Felipe%20Bindandi&fontSize=60&fontColor=4169E1&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descColor=ffffff)
+![Header](/img/Portfólio%20Mágico%20de%20Felipe%20Bindandi.png)
 </div>
 
 
