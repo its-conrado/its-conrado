@@ -1,4 +1,12 @@
-![Header](/img/Portfólio%20Mágico%20de%20Felipe%20Bindandi.png)
+<div align="center">
+  <a href="https://github.com/mandyborges"><img src="./assets/buttons/idioma-pt-ativo.svg" width="130" alt="PT · Português" /></a>
+  <a href="./translations/README.en.md"><img src="./assets/buttons/idioma-en.svg" width="130" alt="EN · English" /></a>
+  <a href="./translations/README.es.md"><img src="./assets/buttons/idioma-es.svg" width="130" alt="ES · Español" /></a>
+  <br/><br/>
+  <img src="/img/Portfólio Mágico de Felipe Bindandi.png" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/amandaborges-693262214"><img src="https://img.shields.io/badge/LinkedIn-FF4695?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+  <a href="./docs/CV.md"><img src="https://img.shields.io/badge/Curr%C3%ADculo-FF4695?style=for-the-badge&logo=readme&logoColor=black" alt="Currículo" /></a>
 </div>
 
 
