@@ -90,7 +90,7 @@ Ago 2026 — Jul 2030
 
 <div align="center">
 
-  <img src="./hogwarts-ai.gif" width="85%" alt="The Wizarding Developer"/>
+  <img src="./banner final (0.5x).gif" width="85%" alt="The Wizarding Developer"/>
 
   <h3>⚡ Where Magic Meets Artificial Intelligence ⚡</h3>
 
