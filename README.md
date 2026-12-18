@@ -1,22 +1,22 @@
 
 <div align="center">
 
-<img src="./Felipe Bindandi portifolio.png" width="100%" alt="The Wizarding Developer"/>
+<img src="./Felipe Bindandi portifolio.png" width="100%" alt="O Desenvolvedor Bruxo"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Building+solutions%2C+one+algorithm+at+a+time..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Construindo+solu%C3%A7%C3%B5es%2C+um+algoritmo+por+vez..." />
 
 <a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
 <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/>
 </a>
 <a href="mailto:felipecbindandi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37" />
-  </a>
-  
+<img src="https://img.shields.io/badge/E--mail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37"/>
+</a>
+
 </div>
 
 ---
 
-## 🪄 Sobre mim | The Wizarding Developer
+## 🪄 Sobre mim | O Desenvolvedor Bruxo
 
 Sou Felipe Bindandi, estudante de Ciência da Computação pela Universidade Cruzeiro do Sul e Jovem Aprendiz na Accenture.
 
@@ -26,7 +26,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ---
 
-## ⚡ Tecnologias e ferramentas | My Spells
+## ⚡ Tecnologias e ferramentas | Meus Feitiços
 
 <div align="center">
 
@@ -36,8 +36,8 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ### Inteligência Artificial e Dados
 
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-101010?style=for-the-badge&logoColor=D4AF37)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-101010?style=for-the-badge)
+![IA Agêntica](https://img.shields.io/badge/IA_Ag%C3%AAntica-101010?style=for-the-badge&logoColor=D4AF37)
+![Engenharia de Prompt](https://img.shields.io/badge/Engenharia_de_Prompt-101010?style=for-the-badge)
 ![APIs](https://img.shields.io/badge/APIs-101010?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-101010?style=for-the-badge&logo=pandas&logoColor=D4AF37)
 ![NumPy](https://img.shields.io/badge/NumPy-101010?style=for-the-badge&logo=numpy&logoColor=D4AF37)
@@ -45,9 +45,10 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ---
 
-## 📜 Experiência profissional | My Journey
+## 📜 Experiência profissional | Minha Jornada
 
 ### Accenture — Jovem Aprendiz
+
 **Setembro de 2026 — Atualmente**
 
 - Apoio às operações de instituições financeiras.
@@ -57,32 +58,32 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ---
 
-## 🎓 Formação acadêmica | Hogwarts Academy
+## 🎓 Formação acadêmica | Academia de Hogwarts
 
 **Ciência da Computação**
 
 Universidade Cruzeiro do Sul
 
-Ago 2026 — Jul 2030
+Agosto de 2026 — Julho de 2030
 
 ---
 
-## 🧪 Projetos planejados | The Chamber of Code
+## 🧪 Projetos planejados | A Câmara dos Códigos
 
-| Projeto | Tecnologias | Status |
+| Projeto | Tecnologias | Situação |
 |---|---|---|
 | Sistema de agentes de IA | Python, APIs e IA | Planejado |
-| Análise financeira com Machine Learning | Python, Pandas e Scikit-learn | Planejado |
+| Análise financeira com Aprendizado de Máquina | Python, Pandas e Scikit-learn | Planejado |
 | API de gestão de dados | Java e SQL | Planejado |
-| Dashboard financeiro | Python e Power BI | Planejado |
+| Painel de indicadores financeiros | Python e Power BI | Planejado |
 
 ---
 
-## 🎯 Objetivos profissionais | My Mission
+## 🎯 Objetivos profissionais | Minha Missão
 
 - Desenvolvimento de software.
 - Inteligência Artificial.
-- Machine Learning.
+- Aprendizado de Máquina.
 - Desenvolvimento e integração de APIs.
 - Soluções tecnológicas para o mercado financeiro.
 
@@ -90,14 +91,14 @@ Ago 2026 — Jul 2030
 
 <div align="center">
 
-  <img src="./banner final (0.5x).gif" width="85%" alt="The Wizarding Developer"/>
+<img src="./banner final (0.5x).gif" width="85%" alt="O Desenvolvedor Bruxo"/>
 
-  <h3>⚡ Where Magic Meets Artificial Intelligence ⚡</h3>
+<h3>⚡ Onde a Magia Encontra a Inteligência Artificial ⚡</h3>
 
-  <i>Turning data into knowledge, and knowledge into innovation.</i>
+<i>Transformando dados em conhecimento e conhecimento em inovação.</i>
 
-  <br/><br/>
+<br/><br/>
 
-  <sub>© 2027 Felipe Bindandi | The Wizarding Developer</sub>
+<sub>© 2027 Felipe Bindandi | O Desenvolvedor Bruxo</sub>
 
 </div>
