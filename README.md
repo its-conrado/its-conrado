@@ -87,3 +87,17 @@ Ago 2026 — Jul 2030
 - Soluções tecnológicas para o mercado financeiro.
 
 ---
+
+<div align="center">
+
+  <img src="./hogwarts-ai.gif" width="85%" alt="The Wizarding Developer"/>
+
+  <h3>⚡ Where Magic Meets Artificial Intelligence ⚡</h3>
+
+  <i>Turning data into knowledge, and knowledge into innovation.</i>
+
+  <br/><br/>
+
+  <sub>© 2027 Felipe Bindandi | The Wizarding Developer</sub>
+
+</div>
