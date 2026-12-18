@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./Felipe Bindandi portifolio.png" width="100%" alt="O Desenvolvedor Bruxo"/>
+<img src="./Felipe Bindandi portifolio2027.png" width="100%" alt="O Desenvolvedor Bruxo"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Construindo+solu%C3%A7%C3%B5es%2C+um+algoritmo+por+vez..." />
 
