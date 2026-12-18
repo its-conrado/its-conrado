@@ -6,6 +6,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Construindo+solu%C3%A7%C3%B5es%2C+um+algoritmo+por+vez..." />
 
 <a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
+<img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37" />
+  </a>
+  
 <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/>
 </a>
 <a href="mailto:felipecbindandi@gmail.com">
@@ -99,6 +102,10 @@ Agosto de 2026 — Julho de 2030
 
 <br/><br/>
 
-<sub>© 2027 Felipe Bindandi | O Desenvolvedor Bruxo</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=850&lines=Intelig%C3%AAncia+Artificial.+Magia+Real.;Transformando+dados+em+conhecimento...;A+magia+nunca+termina..." />
+
+<p><i>Onde a magia encontra a inteligência artificial.</i></p>
+
+<strong>© 2027 Felipe Bindandi | O Desenvolvedor Bruxo</strong>
 
 </div>
