@@ -5,15 +5,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Construindo+solu%C3%A7%C3%B5es%2C+um+algoritmo+por+vez..." />
 
-<a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
-<img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37" />
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
+    <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37" />
   </a>
-  
-<img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/>
-</a>
-<a href="mailto:felipecbindandi@gmail.com">
-<img src="https://img.shields.io/badge/E--mail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37"/>
-</a>
+  <a href="mailto:felipecbindandi@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37" />
+  </a>
 
 </div>
 
