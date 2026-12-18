@@ -96,7 +96,7 @@ Jan 2023 — Dez 2025
 
 <div align="center">
 
-<img src="./banner final (0.5x).gif" width="85%" alt="O Desenvolvedor Bruxo"/>
+<img src="./banner final (0.25x).gif" width="85%" alt="O Desenvolvedor Bruxo"/>
 
 <h3>⚡ Onde a Magia Encontra a Inteligência Artificial ⚡</h3>
 
