@@ -8,11 +8,11 @@
 <div align="center">
 
   <a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37" />
+    <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IiNENEFGMzciIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSJib2xkIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn"/>
   </a>
-  
+
   <a href="mailto:felipecbindandi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37" />
+    <img src="https://img.shields.io/badge/Gmail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Gmail"/>
   </a>
 
 </div>
