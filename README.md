@@ -88,13 +88,6 @@ Ago 2026 — Jul 2030
 
 ---
 
-
-### ⚡ The Wizarding Developer ⚡
-
-*Technology, knowledge and discipline are also forms of magic.*
-
-**Building solutions, one algorithm at a time.**
-
 </div>
 
 <p align="center">
