@@ -109,3 +109,7 @@ Ago 2026 — Jul 2030
 **Building solutions, one algorithm at a time.**
 
 </div>
+
+<p align="center">
+  <img src="./banner.gif" width="100%" alt="Hacker Banner">
+</p>
