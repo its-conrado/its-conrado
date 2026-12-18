@@ -88,19 +88,6 @@ Ago 2026 — Jul 2030
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&bg_color=0D1117&title_color=D4AF37&text_color=FFFFFF&icon_color=D4AF37&hide_border=true"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&bg_color=0D1117&title_color=D4AF37&text_color=FFFFFF&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
 
 ### ⚡ The Wizarding Developer ⚡
 
