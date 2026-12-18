@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![Harry Potter banner](/img/Portfólio%20Mágico%20de%20Felipe%20Bindandi.png)
+![Harry Potter banner](/img/Felipe%20Bindandi%20portifolio.png)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Building+solutions%2C+one+algorithm+at+a+time..." />
 
