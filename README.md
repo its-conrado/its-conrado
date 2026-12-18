@@ -102,7 +102,7 @@ Agosto de 2026 — Julho de 2030
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=850&lines=Intelig%C3%AAncia+Artificial+é=a+Magia+Real.;Transformando+dados+em+conhecimento...;A+magia+nunca+termina..." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=850&lines=Intelig%C3%AAncia+Artificial+%C3%A9+a+magia+real.;Transformando+dados+em+conhecimento...;A+magia+nunca+termina..." />
 
 <p><i>Onde a magia encontra a inteligência artificial.</i></p>
 
