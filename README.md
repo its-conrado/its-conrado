@@ -67,7 +67,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 Universidade Cruzeiro do Sul
 
-Agosto de 2026 — Julho de 2030
+Ago 2026 — Jul 2030
 
 ---
 
@@ -99,8 +99,6 @@ Agosto de 2026 — Julho de 2030
 <h3>⚡ Onde a Magia Encontra a Inteligência Artificial ⚡</h3>
 
 <i>Transformando dados em conhecimento e conhecimento em inovação.</i>
-
-<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=D4AF37&center=true&vCenter=true&width=850&lines=Intelig%C3%AAncia+Artificial+%C3%A9+a+magia+real.;Transformando+dados+em+conhecimento...;A+magia+nunca+termina..." />
 
