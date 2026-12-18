@@ -68,9 +68,6 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 Universidade Cruzeiro do Sul
 Ago 2026 — Jul 2030
 
-Colégio Mackenzie
-Jan 2023 — Dez 2025
-
 ---
 
 ## 🧪 Projetos planejados | A Câmara dos Códigos
