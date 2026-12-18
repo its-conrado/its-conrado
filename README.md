@@ -52,7 +52,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ### Accenture — Jovem Aprendiz
 
-**Setembro de 2026 — Atualmente**
+**Set 2026 — Atualmente**
 
 - Apoio às operações de instituições financeiras.
 - Organização e indexação de documentos digitais.
