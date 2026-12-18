@@ -60,7 +60,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 Universidade Cruzeiro do Sul
 
-2026 — 2030
+Ago 2026 — Jul 2030
 
 ---
 
