@@ -8,7 +8,10 @@
 <a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
 <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=linkedin&logoColor=D4AF37"/>
 </a>
-
+<a href="mailto:felipecbindandi@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-101010?style=for-the-badge&logo=gmail&logoColor=D4AF37" />
+  </a>
+  
 </div>
 
 ---
