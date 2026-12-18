@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![Harry Potter banner](/img/Felipe%20Bindandi%20portifolio.png)
+<img src="./portifolio Felipe Bindandi.png" width="100%" alt="The Wizarding Developer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Building+solutions%2C+one+algorithm+at+a+time..." />
 
@@ -13,7 +13,7 @@
 
 ---
 
-## Sobre mim | The Wizarding Developer
+## 🪄 Sobre mim | The Wizarding Developer
 
 Sou Felipe Bindandi, estudante de Ciência da Computação pela Universidade Cruzeiro do Sul e Jovem Aprendiz na Accenture.
 
@@ -23,7 +23,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ---
 
-## Tecnologias e ferramentas | My Spells
+## ⚡ Tecnologias e ferramentas | My Spells
 
 <div align="center">
 
@@ -42,7 +42,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ---
 
-## Experiência profissional | My Journey
+## 📜 Experiência profissional | My Journey
 
 ### Accenture — Jovem Aprendiz
 **Setembro de 2026 — Atualmente**
@@ -54,7 +54,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 ---
 
-## Formação acadêmica | Hogwarts Academy
+## 🎓 Formação acadêmica | Hogwarts Academy
 
 **Ciência da Computação**
 
@@ -64,7 +64,7 @@ Universidade Cruzeiro do Sul
 
 ---
 
-## Projetos planejados | The Chamber of Code
+## 🧪 Projetos planejados | The Chamber of Code
 
 | Projeto | Tecnologias | Status |
 |---|---|---|
@@ -75,7 +75,7 @@ Universidade Cruzeiro do Sul
 
 ---
 
-## Objetivos profissionais | My Mission
+## 🎯 Objetivos profissionais | My Mission
 
 - Desenvolvimento de software.
 - Inteligência Artificial.
@@ -85,7 +85,7 @@ Universidade Cruzeiro do Sul
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -99,7 +99,7 @@ Universidade Cruzeiro do Sul
 
 <div align="center">
 
-### The Wizarding Developer
+### ⚡ The Wizarding Developer ⚡
 
 *Technology, knowledge and discipline are also forms of magic.*
 
