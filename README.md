@@ -24,9 +24,7 @@
 ## 🪄 Sobre mim | O Desenvolvedor Bruxo
 
 Sou Felipe Bindandi, estudante de Ciência da Computação pela Universidade Cruzeiro do Sul e Jovem Aprendiz na Accenture.
-
 Tenho interesse em desenvolvimento de sistemas, inteligência artificial, análise de dados e soluções tecnológicas aplicadas ao mercado financeiro.
-
 Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta de transformação.
 
 ---
@@ -37,7 +35,6 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 
 <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode&perline=5"/>
 
-</div>
 
 ### Inteligência Artificial e Dados
 
@@ -48,12 +45,13 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 ![NumPy](https://img.shields.io/badge/NumPy-101010?style=for-the-badge&logo=numpy&logoColor=D4AF37)
 ![Power BI](https://img.shields.io/badge/Power_BI-101010?style=for-the-badge)
 
+</div>
+
 ---
 
 ## 📜 Experiência profissional | Minha Jornada
 
 ### Accenture — Jovem Aprendiz
-
 **Set 2026 — Atualmente**
 
 - Apoio às operações de instituições financeiras.
