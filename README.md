@@ -5,8 +5,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=D4AF37&center=true&vCenter=true&width=850&lines=%3E+Construindo+solu%C3%A7%C3%B5es%2C+um+algoritmo+por+vez..." />
 
-<div align="center">
-
   <a href="https://www.linkedin.com/in/felipe-bindandi-1355672b2/">
     <img src="https://img.shields.io/badge/LinkedIn-101010?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iMiIgeT0iMjAiIGZpbGw9IiNENEFGMzciIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSJib2xkIj5pbjwvdGV4dD48L3N2Zz4=" alt="LinkedIn"/>
   </a>
