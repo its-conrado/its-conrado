@@ -66,7 +66,7 @@ Acredito no aprendizado contínuo, na inovação e na tecnologia como ferramenta
 **Ciência da Computação**
 
 Universidade Cruzeiro do Sul
-Ago 2026 — Jul 2030
+**Ago 2026 — Jul 2030**
 
 ---
 
