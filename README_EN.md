@@ -111,7 +111,7 @@ Cruzeiro do Sul University
 
 <div align="center">
 
-<img src="./banner final (0.25x).gif" width="85%" alt="The Wizard Developer"/>
+<img src="./banner final (0.25x)-EN.gif" width="85%" alt="The Wizard Developer"/>
 
 <h3>⚡ Where Magic Meets Artificial Intelligence ⚡</h3>
 
