@@ -1,10 +1,16 @@
 <div align="center">
 
-  <a href="./README.md">🇧🇷 Português</a>
-  &nbsp; | &nbsp;
-  <a href="./README_EN.md">🇺🇸 English</a>
-  &nbsp; | &nbsp;
-  <a href="./README_ES.md">🇪🇸 Español</a>
+  <a href="./README.md">
+    <img src="https://img.shields.io/badge/🇧🇷_PORTUGUÊS-101010?style=for-the-badge&labelColor=D4AF37" alt="Português"/>
+  </a>
+
+  <a href="./README_EN.md">
+    <img src="https://img.shields.io/badge/🇺🇸_ENGLISH-101010?style=for-the-badge&labelColor=D4AF37" alt="English"/>
+  </a>
+
+  <a href="./README_ES.md">
+    <img src="https://img.shields.io/badge/🇪🇸_ESPAÑOL-101010?style=for-the-badge&labelColor=D4AF37" alt="Español"/>
+  </a>
 
 </div>
 
