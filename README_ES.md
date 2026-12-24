@@ -90,12 +90,16 @@ Universidad Cruzeiro do Sul
 
 ## 🧪 Proyectos planificados | La Cámara de los Códigos
 
+<div align="center">
+  
 | Proyecto | Tecnologías | Estado |
 |---|---|---|
 | Sistema de agentes de IA | Python, APIs e IA | Planificado |
 | Análisis financiero con Aprendizaje Automático | Python, Pandas y Scikit-learn | Planificado |
 | API de gestión de datos | Java y SQL | Planificado |
 | Panel de indicadores financieros | Python y Power BI | Planificado |
+
+</div>
 
 ---
 
