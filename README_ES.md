@@ -111,7 +111,7 @@ Universidad Cruzeiro do Sul
 
 <div align="center">
 
-<img src="./banner final (0.25x).gif" width="85%" alt="El Desarrollador Mago"/>
+<img src="./banner final (0.25x)-ES.gif" width="85%" alt="El Desarrollador Mago"/>
 
 <h3>⚡ Donde la Magia se Encuentra con la Inteligencia Artificial ⚡</h3>
 
