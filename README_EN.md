@@ -39,9 +39,7 @@
 ## 🪄 About Me | The Wizard Developer
 
 I'm Felipe Bindandi, a Computer Science student at Cruzeiro do Sul University and a Young Apprentice at Accenture.
-
 I'm interested in software development, artificial intelligence, data analysis, and technology solutions for the financial sector.
-
 I believe in continuous learning, innovation, and technology as a driving force for transformation.
 
 ---
