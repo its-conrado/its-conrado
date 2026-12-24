@@ -90,12 +90,16 @@ Cruzeiro do Sul University
 
 ## 🧪 Planned Projects | The Chamber of Codes
 
+<div align="center">
+
 | Project | Technologies | Status |
 |---|---|---|
 | AI Agent System | Python, APIs and AI | Planned |
 | Financial Analysis with Machine Learning | Python, Pandas and Scikit-learn | Planned |
 | Data Management API | Java and SQL | Planned |
 | Financial Indicators Dashboard | Python and Power BI | Planned |
+
+</div>
 
 ---
 
