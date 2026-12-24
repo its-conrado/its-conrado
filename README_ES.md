@@ -39,9 +39,7 @@
 ## 🪄 Sobre mí | El Desarrollador Mago
 
 Soy Felipe Bindandi, estudiante de Ciencias de la Computación en la Universidad Cruzeiro do Sul y Joven Aprendiz en Accenture.
-
 Me interesa el desarrollo de sistemas, la inteligencia artificial, el análisis de datos y las soluciones tecnológicas aplicadas al sector financiero.
-
 Creo en el aprendizaje continuo, la innovación y la tecnología como herramienta de transformación.
 
 ---
