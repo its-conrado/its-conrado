@@ -1,15 +1,15 @@
 <div align="center">
 
   <a href="./README.md">
-    <img src="https://img.shields.io/badge/🇧🇷_PORTUGUÊS-101010?style=for-the-badge&labelColor=D4AF37" alt="Português"/>
+    <img src="./portugues.svg" alt="Português"/>
   </a>
-
+  &nbsp;
   <a href="./README_EN.md">
-    <img src="https://img.shields.io/badge/🇺🇸_ENGLISH-101010?style=for-the-badge&labelColor=D4AF37" alt="English"/>
+    <img src="./english.svg" alt="English"/>
   </a>
-
+  &nbsp;
   <a href="./README_ES.md">
-    <img src="https://img.shields.io/badge/🇪🇸_ESPAÑOL-101010?style=for-the-badge&labelColor=D4AF37" alt="Español"/>
+    <img src="./espanol.svg" alt="Español"/>
   </a>
 
 </div>
